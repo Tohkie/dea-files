@@ -18,6 +18,7 @@
     p7zip
     rofi
     kitty # terminal
+    yazi # terminal file explorer
     starship # shell customizer
     tree
     btop-cuda # system monitoring
