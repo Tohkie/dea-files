@@ -1,7 +1,7 @@
 {
   pkgs,
   root,
-  lib, 
+  lib,
   ...
 }: {
   imports = [

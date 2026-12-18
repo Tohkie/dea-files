@@ -1,7 +1,7 @@
 {upkgs, ...}: {
   programs.steam = {
     enable = true;
-    package = upkgs.millennium-steam;
+    package = upkgs.steamWithMillennium;
 
     remotePlay.openFirewall = true; # Open ports in the firewall for Steam Remote Play
     dedicatedServer.openFirewall = true; # Open ports in the firewall for Source Dedicated Server

@@ -22,10 +22,10 @@
     upkgs = {
       inherit system;
       source = inputs.nixpkgs-unstable;
-      overlays = [
-        inputs.millennium.overlays.default
-        (import ./overlays args)
-      ];
+      # overlays = [
+      #   inputs.millennium.overlays.default
+      #   (import ./overlays args)
+      # ];
       config = {
         allowUnfree = true;
         allowBroken = false;

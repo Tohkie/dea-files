@@ -22,7 +22,7 @@
     starship # shell customizer
     tree
     btop-cuda # system monitoring
-    croc # e2ee file transfer
+    magic-wormhole # e2ee file transfer
     chawan # tui browser cha <url>
     shellcheck # sh warning
     calcure # calendar app TODO: remove & fork calendar.vim
@@ -70,6 +70,7 @@
     # notepadqq # TODO: which is better?
     sqlitebrowser
     bottles # windows emulation
+    steamWithMillennium # millennium overlays
 
     # dependencies 
     libsForQt5.qtbase # vivaldi + others

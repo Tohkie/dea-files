@@ -22,11 +22,6 @@
     nix-flatpak.url = "github:gmodena/nix-flatpak/?ref=latest";
     nixcats.url = "github:BirdeeHub/nixCats-nvim";
 
-    millennium = {
-      url = "github:SteamClientHomebrew/millennium?dir=packages/nix";
-      inputs.nixpkgs.follows = "nixpkgs-unstable";
-    };
-
     plasma-manager = {
       url = "github:nix-community/plasma-manager";
       inputs.nixpkgs.follows = "nixpkgs-unstable";
@@ -50,6 +45,11 @@
 
     stylix = {
       url = "github:nix-community/stylix";
+      inputs.nixpkgs.follows = "nixpkgs-unstable";
+    };
+
+    mcsr-nixos = {
+      url = "github:uku3lig/mcsr-nixos";
       inputs.nixpkgs.follows = "nixpkgs-unstable";
     };
   };
