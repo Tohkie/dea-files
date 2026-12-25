@@ -12,19 +12,25 @@
   environment.systemPackages = with upkgs; [
     # CLI tools
     git
+    lazygit
     wget
     unzip
     p7zip
+    rofi
     kitty # terminal
+    yazi # terminal file explorer
     starship # shell customizer
+    tree
     btop-cuda # system monitoring
-    croc # e2ee file transfer
+    magic-wormhole # e2ee file transfer
     chawan # tui browser cha <url>
     shellcheck # sh warning
     calcure # calendar app TODO: remove & fork calendar.vim
+    
+    # fonts
+    nerd-fonts.droid-sans-mono
 
     # editors
-    #lunarvim
     vscode
 
     # languages
@@ -36,6 +42,19 @@
 
     # window management
     wayland
+    waywall
+    pipewire               # audio
+    waybar                 # bar
+    noctalia               # desktop shell
+    awww                   # wallpaper daemon
+    xdg-desktop-portal-wlr # wlr display + screenshare
+    slurp                  # cropping screenshots
+    dunst                  # notification daemon
+    libnotify              # notification lib
+    wl-clipboard           # clipboard obv
+    wlsunset               # gamma for day/night cycles
+    playerctl              # media players 
+    grim                   # image clipboard
 
     # programs 
     vivaldi # TODO: switch to zen later
@@ -47,15 +66,17 @@
     qbittorrent
     libreoffice-qt # libreoffice
     notepad-next # notepad++
+    thunderbird
     # notepadqq # TODO: which is better?
     sqlitebrowser
     bottles # windows emulation
+    steamWithMillennium # millennium overlays
 
     # dependencies 
-    qt5.qtbase # vivaldi + others
+    libsForQt5.qtbase # vivaldi + others
     libsForQt5.qtstyleplugin-kvantum # libs for Qt5
     libsForQt5.qt5ct
-    libsForQt5.qt5.qtbase
+    qt5.qtbase
 
     hunspell # spellcheck for libreoffice
     hunspellDicts.uk_UA
@@ -64,5 +85,7 @@
 
     ffmpeg-full # mpv + syncplay
     yt-dlp
+    footage
+    constrict
   ];
 }
