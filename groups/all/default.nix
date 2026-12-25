@@ -7,7 +7,6 @@
   ];
 
   boot.loader.systemd-boot.enable = lib.mkDefault true;
-  boot.loader.systemd-boot.configurationLimit = 20;
   boot.loader.efi.canTouchEfiVariables = true;
 
   networking.hostName = lib.mkDefault "tohka";
