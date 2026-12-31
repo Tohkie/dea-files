@@ -1,6 +1,7 @@
 {
   pkgs,
   root,
+  lib,
   ...
 }: {
   imports = [
@@ -14,8 +15,13 @@
     layout = "us";
     variant = "";
   };
+
   # Enable the KDE Plasma Desktop Environment.
-  services.displayManager.sddm.enable = true;
+  services.displayManager.sddm = {
+    enable = true;
+    wayland.enable = lib.mkDefault true;
+  };
+
   services.desktopManager.plasma6.enable = true;
 
   # Enable CUPS to print documents.
@@ -29,9 +35,10 @@
 
     alsa.enable = true;
     alsa.support32Bit = true;
-    # pulse.enable = true;
-    # jack.enable = true;
+    pulse.enable = true;
+    jack.enable = true;
   };
+  services.pulseaudio.enable = false;
 
   security.polkit.enable = true;
 
@@ -39,7 +46,8 @@
 
   services.mullvad-vpn = {
     enable = true;
-    package = pkgs.mullvad-vpn; # mullvad only has the cli
+    gui.enable = true;
+    # package = pkgs.mullvad-vpn; # mullvad only has the cli
   };
 
   # Enable docker virtualisation.
@@ -64,6 +72,15 @@
     flake = "/home/dea/dea-files"; # sets NH_OS_FLAKE variable for you
   };
 
+  programs.mango = {
+    enable = true; 
+  };
+
+  programs.silentSDDM = {
+    enable = true;
+    theme = "default";
+  };
+
   users.users.dea = {
     description = "dea";
     isNormalUser = true;
@@ -74,7 +91,6 @@
     ];
     packages = with pkgs; [
       kdePackages.kate
-      #  thunderbird
     ];
   };
 

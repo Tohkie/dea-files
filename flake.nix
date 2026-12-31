@@ -9,10 +9,16 @@
     home-manager-unstable.url = "github:nix-community/home-manager";
     home-manager-unstable.inputs.nixpkgs.follows = "nixpkgs-unstable";
 
-    cerulean.url = "github:cry128/cerulean/v0.2.5-alpha";
+    cerulean.url = "github:cry128/cerulean/refactor/snowflake";
     cerulean.inputs.systems.follows = "systems";
     cerulean.inputs.nixpkgs.follows = "nixpkgs-unstable";
 
+    zen-browser = {
+      url = "github:0xc000022070/zen-browser-flake";
+      inputs.nixpkgs.follows = "nixpkgs-unstable";
+      inputs.home-manager.follows = "home-manager-unstable";
+    };
+ 
     nix-flatpak.url = "github:gmodena/nix-flatpak/?ref=latest";
     nixcats.url = "github:BirdeeHub/nixCats-nvim";
 
@@ -22,18 +28,32 @@
       inputs.home-manager.follows = "home-manager-unstable";
     };
 
-    millennium = {
-      url = "github:SteamClientHomebrew/millennium?dir=packages/nix";
+    mango = {
+      url = "github:mangowm/mango";
       inputs.nixpkgs.follows = "nixpkgs-unstable";
     };
 
-    zen-browser = {
-      url = "github:0xc000022070/zen-browser-flake";
+    sddm-silent = {
+      url = "github:uiriansan/SilentSDDM";
       inputs.nixpkgs.follows = "nixpkgs-unstable";
-      inputs.home-manager.follows = "home-manager-unstable";
+    };
+
+    awww = {
+      url = "git+https://codeberg.org/LGFae/awww";
+      inputs.nixpkgs.follows = "nixpkgs-unstable";
+    };
+
+    stylix = {
+      url = "github:nix-community/stylix";
+      inputs.nixpkgs.follows = "nixpkgs-unstable";
+    };
+
+    mcsr-nixos = {
+      url = "github:uku3lig/mcsr-nixos";
+      inputs.nixpkgs.follows = "nixpkgs-unstable";
     };
   };
-  
+
   nixConfig = {
     extra-experimental-features = "pipe-operators";
   };

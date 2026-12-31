@@ -2,10 +2,13 @@
   inputs,
   system,
   ...
-} @ args: {
-  nixpkgs.channels = {
-    default = {
+}@args:
+{
+  nixpkgs.channels = rec {
+    base = spkgs;
+    spkgs = {
       inherit system;
+      source = inputs.nixpkgs;
       overlays = [
         (import ./overlays args)
       ];
@@ -19,10 +22,10 @@
     upkgs = {
       inherit system;
       source = inputs.nixpkgs-unstable;
-      overlays = [
-        inputs.millennium.overlays.default
-        (import ./overlays args)
-      ];
+      # overlays = [
+      #   inputs.millennium.overlays.default
+      #   (import ./overlays args)
+      # ];
       config = {
         allowUnfree = true;
         allowBroken = false;
